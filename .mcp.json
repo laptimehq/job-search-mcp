@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobs": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/google-jobs-scraper,laptime/ats-jobs-scraper"
+    }
+  }
+}

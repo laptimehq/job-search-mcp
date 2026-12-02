@@ -1,0 +1,24 @@
+{
+  "name": "jobs",
+  "version": "1.0.0",
+  "description": "Job search MCP server and API for Claude, ChatGPT, Cursor and VS Code: Google Jobs with salaries and every apply link, plus jobs from Greenhouse, Lever, Ashby, Workday and 16 more ATS platforms.",
+  "author": {
+    "name": "Laptime",
+    "url": "https://github.com/laptimehq"
+  },
+  "homepage": "https://github.com/laptimehq/job-search-mcp",
+  "repository": "https://github.com/laptimehq/job-search-mcp",
+  "license": "MIT",
+  "keywords": [
+    "job boards",
+    "mcp",
+    "apify",
+    "jobs",
+    "job-search",
+    "google-jobs",
+    "job-scraper",
+    "greenhouse",
+    "lever"
+  ],
+  "privacyPolicyUrl": "https://docs.apify.com/legal/privacy-policy"
+}

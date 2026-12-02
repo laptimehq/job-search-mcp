@@ -1,0 +1,2 @@
+[mcp_servers.jobs]
+url = "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/google-jobs-scraper,laptime/ats-jobs-scraper"
