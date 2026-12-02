@@ -17,6 +17,12 @@ description: Job boards data through the jobs MCP tools (Google Jobs, Company ca
 
 If only Apify's generic `call-actor` is available, call it with `actor: "laptime/<name>"` (for example `laptime/google-jobs-scraper`) and the same input; the run flow is the same.
 
+## Good to know
+
+- Google Jobs only covers countries where Google shows its jobs box. On 2 Dec 2026 the US and the UK returned jobs and the Netherlands and Germany none (on 18 Nov: India yes, Australia no). There, go straight to company career pages: `laptime--ats-jobs-scraper` with `searchAllCompanies: true`, `keywords`, `locations` and `postedWithinDays`.
+- Keep career-page searches bounded: set `maxBoards` (1000 reads the largest boards in about a minute) and `maxItems`. `maxBoards: 0` reads every board in the directory (about 55,000) and can run for many minutes; use it only when the user asks for everything.
+- If a search returns nothing, say so and offer a wider date window or the local job title (for example "data analist" in Dutch) instead of starting wider searches on your own.
+
 ## Run flow
 
 1. **Start.** Call the tool with an input from the recipes below. The response is the run record: `runId`, `status`, `statusMessage` and `storages.datasets.default` with `id` and `itemCount`. Most Laptime runs finish within this first call.

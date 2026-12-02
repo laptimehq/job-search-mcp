@@ -22,6 +22,8 @@
 
 Job Search MCP connects your AI assistant to live job listings. Ask for roles by title, location and remote status: your assistant searches Google Jobs, which gathers LinkedIn, Indeed and employer listings, and reads company career pages straight from their applicant tracking systems. It answers with salaries, descriptions, dates and apply links.
 
+![Claude Code finds data analyst jobs in London through Job Search MCP and answers with a table of apply links](assets/demo.gif)
+
 ## Set up with your AI agent
 
 Paste this repository's URL into Claude Code, Codex, Cursor or another agent and ask it to set up Job Search MCP. The steps below are written so your agent can follow them.
