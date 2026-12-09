@@ -65,14 +65,14 @@ Paste this repository's URL into Claude Code, Codex, Cursor or another agent and
 
 | Tool | What you get | Store page |
 |---|---|---|
-| **Google Jobs** | Jobs by title, location, radius, date, type and remote: salary, full description, posted date and every apply link (LinkedIn, Indeed, the employer). | [google-jobs-scraper](https://apify.com/laptime/google-jobs-scraper?utm_source=github&utm_medium=mcp) |
-| **Company career pages** | Jobs straight from 20 ATS platforms (Greenhouse, Lever, Ashby, Workday, iCIMS, SmartRecruiters and more) by careers link, domain or keyword. | [ats-jobs-scraper](https://apify.com/laptime/ats-jobs-scraper?utm_source=github&utm_medium=mcp) |
+| **Google Jobs** | Jobs by title, location, radius, date, type and remote: salary, full description, posted date and every apply link (LinkedIn, Indeed, the employer). | [google-jobs-scraper](https://apify.com/laptime/google-jobs-scraper?utm_source=github&utm_medium=mcp&fpr=0ojymf) |
+| **Company career pages** | Jobs straight from 20 ATS platforms (Greenhouse, Lever, Ashby, Workday, iCIMS, SmartRecruiters and more) by careers link, domain or keyword. | [ats-jobs-scraper](https://apify.com/laptime/ats-jobs-scraper?utm_source=github&utm_medium=mcp&fpr=0ojymf) |
 
 All tools are read-only. They never post, message, follow or buy anything.
 
 ## Quick start
 
-1. **Create a free [Apify account](https://console.apify.com/sign-up?utm_source=github&utm_medium=mcp)** if you do not have one.
+1. **Create a free [Apify account](https://console.apify.com/sign-up?utm_source=github&utm_medium=mcp&fpr=0ojymf)** if you do not have one.
 2. **Add the server to your assistant.** Click a button above, or follow the steps for your client below.
 3. **Sign in with Apify when your assistant asks**, then ask a question such as *"Find remote senior Python jobs posted in the last 3 days, with salary where listed, and show the best ten in a table."*
 
@@ -176,7 +176,7 @@ If your client cannot complete the Apify sign-in, send your Apify token as a hea
 
 ## Use it from code
 
-Each tool is also an [Apify Actor](https://apify.com/laptime?utm_source=github&utm_medium=mcp) with a REST API, so you can call it from your own code, a pipeline or an automation, without an assistant. Copy your API token from the [Apify Console integrations page](https://console.apify.com/settings/integrations). The input fields are the same ones the assistant uses; each Store page has an **API** tab with the full input reference.
+Each tool is also an [Apify Actor](https://apify.com/laptime?utm_source=github&utm_medium=mcp&fpr=0ojymf) with a REST API, so you can call it from your own code, a pipeline or an automation, without an assistant. Copy your API token from the [Apify Console integrations page](https://console.apify.com/settings/integrations). The input fields are the same ones the assistant uses; each Store page has an **API** tab with the full input reference.
 
 <details open>
 <summary><b>Python</b></summary>
@@ -257,7 +257,7 @@ Other tools: replace the Actor ID with `laptime/ats-jobs-scraper`.
 
 ## Example output
 
-One row from a real run of [google-jobs-scraper](https://apify.com/laptime/google-jobs-scraper?utm_source=github&utm_medium=mcp) on Apify (2 December 2026), abridged. Your assistant reads rows like this and answers in plain language.
+One row from a real run of [google-jobs-scraper](https://apify.com/laptime/google-jobs-scraper?utm_source=github&utm_medium=mcp&fpr=0ojymf) on Apify (2 December 2026), abridged. Your assistant reads rows like this and answers in plain language.
 
 ```json
 {
@@ -284,8 +284,8 @@ Most Laptime runs finish in seconds, inside the first tool call. Bigger requests
 
 Pay per result, billed to your Apify account, no start fee. There is no subscription to this repository. Prices on 2 December 2026 (Apify free-plan list prices; paid plans pay less, and each pricing page has the details):
 
-- [Google Jobs](https://apify.com/laptime/google-jobs-scraper/pricing?utm_source=github&utm_medium=mcp): $2 per 1,000
-- [Company career pages](https://apify.com/laptime/ats-jobs-scraper/pricing?utm_source=github&utm_medium=mcp): $1 per 1,000
+- [Google Jobs](https://apify.com/laptime/google-jobs-scraper/pricing?utm_source=github&utm_medium=mcp&fpr=0ojymf): $2 per 1,000
+- [Company career pages](https://apify.com/laptime/ats-jobs-scraper/pricing?utm_source=github&utm_medium=mcp&fpr=0ojymf): $1 per 1,000
 
 Your assistant controls cost through result caps such as `maxItems`. Ask for a small number first, then scale up. Runs that return nothing are not charged.
 
@@ -319,7 +319,7 @@ Requests go to Apify's hosted MCP server and run on your Apify account. Apify's 
 
 ## More from Laptime
 
-Job Search MCP is built on [Laptime's Apify Actors](https://apify.com/laptime?utm_source=github&utm_medium=mcp): fast, timed scrapers with pay-per-result pricing. You can also run each tool directly on Apify, from its API, or on a schedule.
+Job Search MCP is built on [Laptime's Apify Actors](https://apify.com/laptime?utm_source=github&utm_medium=mcp&fpr=0ojymf): fast, timed scrapers with pay-per-result pricing. You can also run each tool directly on Apify, from its API, or on a schedule.
 
 - [Instagram MCP](https://github.com/laptimehq/instagram-mcp): Instagram data for your AI assistant.
 - [Reddit MCP](https://github.com/laptimehq/reddit-mcp): Reddit for your AI assistant.
